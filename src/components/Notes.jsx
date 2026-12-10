@@ -33,7 +33,12 @@ const Notes = () => {
                   <Plus size={16} className="note-chevron" aria-hidden="true" />
                 </button>
                 {isOpen && (
-                  <div className="note-body">
+                  <div className="note-body note-body-with-media">
+                    {note.image && (
+                      <div className="note-thumb">
+                        <img src={note.image} alt={note.title} loading="lazy" />
+                      </div>
+                    )}
                     <p>{note.content}</p>
                   </div>
                 )}

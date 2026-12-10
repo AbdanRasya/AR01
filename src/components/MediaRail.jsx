@@ -2,12 +2,15 @@ import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { projects } from '../data/projects';
+import collabStudioImg from '../img/collab-studio.jpg';
+import noteCoverImg from '../img/note-cover.jpg';
 
 const railItems = [
   { type: 'project', project: projects[1] },
   { type: 'project', project: projects[0] },
   {
     type: 'quote',
+    bgImage: collabStudioImg,
     quote:
       '“Ruang kutipan kolaborasi — tempat menampilkan umpan balik nyata dari mentor PPKL atau rekan tim proyek.”',
     author: 'Mentor PPKL · CV Optik Aaliyah (Placeholder)'
@@ -16,8 +19,10 @@ const railItems = [
   { type: 'project', project: projects[3] },
   {
     type: 'quote',
+    bgImage: noteCoverImg,
+    avatar: '/profile.png',
     quote:
-      '“Fokus pada kejelasan alur pengguna, struktur kode yang bersih, dan eksekusi desain yang konsisten dari Figma hingga produksi.”',
+      '“Fokus pada kejelasan alur pengguna, struktur kode yang bersih, dan eksekusi web yang konsisten hingga produksi.”',
     author: 'Prinsip Kerja · Abdan Rasya'
   },
   { type: 'project', project: projects[4] },
@@ -86,8 +91,28 @@ const MediaRail = () => {
             if (item.type === 'quote') {
               return (
                 <div className="rail-quote-card" key={`quote-${idx}`}>
-                  <p className="rail-quote-text">{item.quote}</p>
-                  <span className="rail-quote-author">{item.author}</span>
+                  <img
+                    src={item.bgImage}
+                    alt=""
+                    aria-hidden="true"
+                    className="rail-quote-bg"
+                    loading="lazy"
+                  />
+                  <div className="rail-quote-scrim" />
+                  <div className="rail-quote-inner">
+                    <p className="rail-quote-text">{item.quote}</p>
+                    <div className="rail-quote-footer">
+                      {item.avatar && (
+                        <img
+                          src={item.avatar}
+                          alt="Abdan Rasya"
+                          className="rail-quote-avatar"
+                          loading="lazy"
+                        />
+                      )}
+                      <span className="rail-quote-author">{item.author}</span>
+                    </div>
+                  </div>
                 </div>
               );
             }
