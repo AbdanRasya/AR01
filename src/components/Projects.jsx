@@ -17,7 +17,7 @@ const Projects = () => {
         <div className="container">
           <div className="work-header">
             <h2 className="section-heading" style={{ marginBottom: 0 }}>Work</h2>
-            <Link to={`/project/${projects[0].id}`} className="see-all-link">
+            <Link to="/work" className="see-all-link">
               See all <ArrowRight size={15} />
             </Link>
           </div>
