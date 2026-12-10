@@ -69,6 +69,18 @@ const ProjectDetail = () => {
                 <div className="detail-meta-val">{project.role}</div>
               </div>
             )}
+            {project.hardware && (
+              <div className="detail-meta-item">
+                <div className="detail-meta-label">Hardware</div>
+                <div className="detail-meta-val">{project.hardware}</div>
+              </div>
+            )}
+            {project.focus && (
+              <div className="detail-meta-item">
+                <div className="detail-meta-label">Focus</div>
+                <div className="detail-meta-val">{project.focus}</div>
+              </div>
+            )}
             <div className="detail-meta-item">
               <div className="detail-meta-label">Tech Stack</div>
               <div className="tech-tags-inline">

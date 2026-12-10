@@ -8,8 +8,33 @@ import imgPusaka from '../img/hd-pusaka.jpg';
 import imgAssignment from '../img/hd-assignment.jpg';
 import imgSipmbg from '../img/hd-sipmbg.jpg';
 import imgNeokriya from '../img/hd-neokriya.jpg';
+import imgSmartToilet from '../img/hd-smart-toilet.jpg';
 
 export const projects = [
+  {
+    id: 205,
+    title: 'Smart Toilet',
+    subtitle: 'IoT Monitoring System — Project Unggulan',
+    category: 'IoT Development · Web Dashboard',
+    year: '2025',
+    role: 'IoT & Web Developer',
+    hardware: 'HC-SR04, MQ-2, KY-038, LED, Buzzer',
+    focus: 'IoT development, sensor integration, embedded programming, web dashboard',
+    desc: 'Sistem monitoring toilet sekolah berbasis ESP32 dan MicroPython untuk mendeteksi indikasi asap rokok, suara, serta keberadaan orang secara real-time.',
+    fullDesc:
+      'Smart Toilet adalah sistem monitoring IoT unggulan untuk lingkungan sekolah yang dirancang guna mendeteksi indikasi asap rokok, tingkat kebisingan suara, dan keberadaan orang di dalam ruangan.\n\nSeluruh sensor terhubung ke mikrokontroler ESP32 yang diprogram menggunakan MicroPython dan berjalan melalui jaringan Wi-Fi Access Point, mengirimkan data ke dashboard web berbasis HTML, CSS, dan JavaScript secara real-time sekaligus memicu indikator LED dan buzzer saat terdeteksi anomali.',
+    features: [
+      'Deteksi keberadaan pengguna secara akurat menggunakan sensor ultrasonik HC-SR04.',
+      'Deteksi indikasi asap rokok dan kualitas udara menggunakan sensor gas MQ-2.',
+      'Pemantauan tingkat suara dan anomali kebisingan melalui sensor suara KY-038.',
+      'Peringatan lokal otomatis menggunakan indikator LED dan Buzzer berbasis ESP32 + MicroPython.',
+      'Dashboard web real-time (HTML, CSS, JavaScript) yang dapat diakses langsung melalui Wi-Fi Access Point.'
+    ],
+    image: imgSmartToilet,
+    tech: ['MicroPython', 'ESP32', 'HTML', 'CSS', 'JavaScript', 'Wi-Fi AP'],
+    demoUrl: '#',
+    githubUrl: '#'
+  },
   {
     id: 201,
     title: 'PUSAKA',

@@ -20,9 +20,11 @@ import {
   SiVite,
   SiPostgresql,
   SiPrisma,
-  SiSqlite
+  SiSqlite,
+  SiMicropython,
+  SiEspressif
 } from 'react-icons/si';
-import { Database, Terminal } from 'lucide-react';
+import { Cpu, Database, Terminal } from 'lucide-react';
 import { useReveal } from '../hooks/useReveal';
 
 const stackGroups = [
@@ -57,8 +59,11 @@ const stackGroups = [
   },
   {
     num: '03',
-    category: 'Tools & Workflow',
+    category: 'Tools, Embedded & IoT',
     items: [
+      { name: 'MicroPython', icon: <SiMicropython size={15} /> },
+      { name: 'ESP32', icon: <SiEspressif size={15} /> },
+      { name: 'IoT Sensors', icon: <Cpu size={15} /> },
       { name: 'Git', icon: <FaGitAlt size={16} /> },
       { name: 'GitHub', icon: <FaGithub size={16} /> },
       { name: 'Vite', icon: <SiVite size={15} /> },
