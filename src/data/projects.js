@@ -118,17 +118,17 @@ export const projects = [
   {
     id: 204,
     title: 'Neo-Kriya',
-    subtitle: 'Next.js Digital Platform',
-    category: 'Web Development',
+    subtitle: 'B2B Digital Craft & Supplier Platform',
+    category: 'Web Development · B2B Platform',
     year: '2025',
     role: 'Web Developer',
-    desc: 'Proyek pengembangan platform digital Neo-Kriya yang dibangun menggunakan Next.js sebagai fondasi utama aplikasi web.',
+    desc: 'Platform B2B digital Neo-Kriya yang dibangun menggunakan Next.js untuk menghubungkan pelaku usaha dan mitra bisnis secara terstruktur.',
     fullDesc:
-      'Neo-Kriya adalah proyek pengembangan platform digital modern yang memanfaatkan Next.js sebagai fondasi utama arsitektur aplikasinya.\n\nFokus pengembangan diarahkan pada performa rendering yang cepat, struktur routing yang rapi, serta fondasi kode yang siap dikembangkan menjadi platform digital berskala luas.',
+      'Neo-Kriya adalah proyek pengembangan platform B2B digital yang memanfaatkan Next.js sebagai fondasi utama arsitektur aplikasinya.\n\nDirancang untuk mendukung kebutuhan bisnis antarmitra (B2B) dengan performa rendering yang cepat, struktur routing yang rapi, serta fondasi kode modular yang siap dikembangkan untuk ekosistem pengadaan dan kolaborasi produk kriya.',
     features: [
-      'Fondasi aplikasi web modern berbasis Next.js dengan struktur halaman terorganisir.',
-      'Optimasi performa loading dan navigasi antar halaman yang mulus.',
-      'Komponen modular yang mudah diperluas untuk kebutuhan fitur lanjutan.'
+      'Arsitektur platform B2B berbasis Next.js dengan struktur halaman dan alur mitra yang terorganisir.',
+      'Optimasi performa rendering dan navigasi antar halaman katalog maupun layanan bisnis.',
+      'Komponen modular yang mudah diperluas untuk kebutuhan transaksi dan kemitraan B2B lanjutan.'
     ],
     image: imgNeokriya,
     tech: ['Next.js'],
