@@ -1,36 +1,64 @@
 import React from 'react';
-import { ExternalLink } from 'lucide-react';
-import { FaGithub as Github } from 'react-icons/fa';
-
-import { projects } from '../data/projects';
-
 import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
+import { projects } from '../data/projects';
+import { useReveal } from '../hooks/useReveal';
 
 const Projects = () => {
+  const [ref, isVisible] = useReveal();
+
+  const topRow = [...projects, ...projects];
+  const reversed = [...projects].reverse();
+  const bottomRow = [...reversed, ...reversed];
+
   return (
-    <section id="projects">
-      <div className="container">
-        <h2 className="section-title">Featured Works</h2>
-        <div className="projects-grid">
-          {projects.map((project) => (
-            <div className="project-card" key={project.id} style={{ display: 'flex', flexDirection: 'column' }}>
-              <img src={project.image} alt={project.title} className="project-image" />
-              <div className="project-info" style={{ flexGrow: 1, display: 'flex', flexDirection: 'column' }}>
-                <h3 className="project-title">{project.title}</h3>
-                <p className="project-desc" style={{ flexGrow: 1 }}>{project.desc}</p>
-                <div className="tech-stack">
-                  {project.tech.map((tech, index) => (
-                    <span className="tech-tag" key={index}>{tech}</span>
-                  ))}
-                </div>
-                <div className="project-links" style={{ marginTop: 'auto' }}>
-                  <Link to={`/project/${project.id}`} className="btn btn-primary" style={{ width: '100%', display: 'flex', justifyContent: 'center' }}>
-                    Explore Project
-                  </Link>
-                </div>
-              </div>
+    <section id="work" className="work-section">
+      <div className={`reveal ${isVisible ? 'is-visible' : ''}`} ref={ref}>
+        <div className="container">
+          <div className="work-header">
+            <h2 className="section-heading" style={{ marginBottom: 0 }}>Work</h2>
+            <Link to={`/project/${projects[0].id}`} className="see-all-link">
+              See all <ArrowRight size={15} />
+            </Link>
+          </div>
+        </div>
+
+        <div className="marquee-showcase">
+          <div className="marquee-row">
+            <div className="marquee-track marquee-right">
+              {topRow.map((project, idx) => (
+                <Link
+                  to={`/project/${project.id}`}
+                  className="mosaic-item"
+                  key={`top-${project.id}-${idx}`}
+                >
+                  <img src={project.image} alt={project.title} loading="lazy" />
+                  <div className="mosaic-overlay">
+                    <span className="mosaic-title">{project.title}</span>
+                    <span className="mosaic-year">{project.year}</span>
+                  </div>
+                </Link>
+              ))}
             </div>
-          ))}
+          </div>
+
+          <div className="marquee-row">
+            <div className="marquee-track marquee-left">
+              {bottomRow.map((project, idx) => (
+                <Link
+                  to={`/project/${project.id}`}
+                  className="mosaic-item"
+                  key={`bot-${project.id}-${idx}`}
+                >
+                  <img src={project.image} alt={project.title} loading="lazy" />
+                  <div className="mosaic-overlay">
+                    <span className="mosaic-title">{project.title}</span>
+                    <span className="mosaic-year">{project.year}</span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </section>

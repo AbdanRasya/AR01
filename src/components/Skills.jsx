@@ -1,57 +1,83 @@
 import React from 'react';
-import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaBootstrap, FaPhp, FaLaravel, FaFigma } from 'react-icons/fa';
-import { SiTailwindcss, SiMysql } from 'react-icons/si';
-import { Layout, Server, PenTool } from 'lucide-react';
+import {
+  FaHtml5,
+  FaCss3Alt,
+  FaJs,
+  FaReact,
+  FaBootstrap,
+  FaPhp,
+  FaLaravel,
+  FaGitAlt,
+  FaGithub,
+  FaNodeJs
+} from 'react-icons/fa';
+import {
+  SiTailwindcss,
+  SiMysql,
+  SiNextdotjs,
+  SiExpress,
+  SiFirebase,
+  SiVite
+} from 'react-icons/si';
+import { Terminal } from 'lucide-react';
+import { useReveal } from '../hooks/useReveal';
 
-const skillCategories = [
+const stackGroups = [
   {
-    title: 'Frontend',
-    icon: <Layout size={24} />,
-    skills: [
-      { name: 'HTML', icon: <FaHtml5 size={20} /> },
-      { name: 'CSS', icon: <FaCss3Alt size={20} /> },
-      { name: 'JavaScript', icon: <FaJs size={20} /> },
-      { name: 'React', icon: <FaReact size={20} /> },
-      { name: 'Tailwind CSS', icon: <SiTailwindcss size={20} /> },
-      { name: 'Bootstrap', icon: <FaBootstrap size={20} /> },
+    num: '01',
+    category: 'Frontend',
+    items: [
+      { name: 'HTML5', icon: <FaHtml5 size={16} /> },
+      { name: 'CSS3', icon: <FaCss3Alt size={16} /> },
+      { name: 'JavaScript', icon: <FaJs size={16} /> },
+      { name: 'React', icon: <FaReact size={16} /> },
+      { name: 'Next.js', icon: <SiNextdotjs size={15} /> },
+      { name: 'Tailwind CSS', icon: <SiTailwindcss size={16} /> },
+      { name: 'Bootstrap', icon: <FaBootstrap size={16} /> }
     ]
   },
   {
-    title: 'Backend',
-    icon: <Server size={24} />,
-    skills: [
-      { name: 'PHP', icon: <FaPhp size={20} /> },
-      { name: 'Laravel', icon: <FaLaravel size={20} /> },
-      { name: 'MySQL', icon: <SiMysql size={20} /> },
+    num: '02',
+    category: 'Backend & Database',
+    items: [
+      { name: 'PHP', icon: <FaPhp size={17} /> },
+      { name: 'Laravel', icon: <FaLaravel size={16} /> },
+      { name: 'Node.js', icon: <FaNodeJs size={16} /> },
+      { name: 'Express.js', icon: <SiExpress size={15} /> },
+      { name: 'MySQL', icon: <SiMysql size={17} /> },
+      { name: 'Firebase', icon: <SiFirebase size={15} /> }
     ]
   },
   {
-    title: 'Design',
-    icon: <PenTool size={24} />,
-    skills: [
-      { name: 'Figma', icon: <FaFigma size={20} /> },
-      { name: 'UI/UX Design', icon: <PenTool size={20} /> },
+    num: '03',
+    category: 'Tools & Workflow',
+    items: [
+      { name: 'Git', icon: <FaGitAlt size={16} /> },
+      { name: 'GitHub', icon: <FaGithub size={16} /> },
+      { name: 'Vite', icon: <SiVite size={15} /> },
+      { name: 'REST API', icon: <Terminal size={15} /> }
     ]
   }
 ];
 
 const Skills = () => {
+  const [ref, isVisible] = useReveal();
+
   return (
-    <section id="skills">
-      <div className="container">
-        <h2 className="section-title">Tech Stack & Skills</h2>
-        <div className="skills-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem' }}>
-          {skillCategories.map((category, idx) => (
-            <div className="skill-card glass" key={idx} style={{ padding: '2rem', borderRadius: '20px' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '1.5rem' }}>
-                <span style={{ color: 'var(--accent-color)' }}>{category.icon}</span>
-                <h3 style={{ fontSize: '1.5rem' }}>{category.title}</h3>
-              </div>
-              <div className="skills-container" style={{ justifyContent: 'flex-start' }}>
-                {category.skills.map((skill, index) => (
-                  <div className="skill-item" key={index} style={{ padding: '0.5rem 1rem' }}>
-                    <span style={{ color: 'var(--accent-color)' }}>{skill.icon}</span>
-                    <span style={{ fontSize: '0.9rem', fontWeight: '500' }}>{skill.name}</span>
+    <section id="tech-stack" className="tech-section">
+      <div className={`container reveal ${isVisible ? 'is-visible' : ''}`} ref={ref}>
+        <h2 className="section-heading">Tech Stack</h2>
+
+        <div className="approach-table">
+          {stackGroups.map((group) => (
+            <div className="tech-row" key={group.num}>
+              <span className="approach-num">{group.num}</span>
+              <h3 className="approach-title">{group.category}</h3>
+              <div className="tech-pill-list">
+                {group.items.map((item, idx) => (
+                  <div className="tech-pill" key={idx}>
+                    <span className="tech-pill-icon">{item.icon}</span>
+                    <span>{item.name}</span>
                   </div>
                 ))}
               </div>

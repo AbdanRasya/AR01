@@ -1,24 +1,26 @@
-import React from 'react'
-import Hero from '../components/Hero'
-import About from '../components/About'
-import Projects from '../components/Projects'
-import Skills from '../components/Skills'
-import Experience from '../components/Experience'
-import Certificates from '../components/Certificates'
-import Contact from '../components/Contact'
+import React from 'react';
+import Hero from '../components/Hero';
+import MediaRail from '../components/MediaRail';
+import About from '../components/About';
+import Approach from '../components/Approach';
+import Skills from '../components/Skills';
+import Projects from '../components/Projects';
+import Notes from '../components/Notes';
+import Contact from '../components/Contact';
 
 const Home = () => {
   return (
     <main>
       <Hero />
+      <MediaRail />
       <About />
+      <Approach />
       <Skills />
       <Projects />
-      <Experience />
-      <Certificates />
+      <Notes />
       <Contact />
     </main>
-  )
-}
+  );
+};
 
-export default Home
+export default Home;

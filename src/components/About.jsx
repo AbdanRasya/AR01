@@ -1,27 +1,57 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { ArrowRight } from 'lucide-react';
+import { useReveal } from '../hooks/useReveal';
+
+const credentials = [
+  { label: 'Pra Praktek Kerja Lapangan — CV Optik Aaliyah Indonesia', meta: 'Jul – Des 2025' },
+  { label: 'Programmer & Web Developer (DTP) — SMK Telkom Sidoarjo', meta: '2024 – 2025' },
+  { label: 'Top 10 Finalis Sefest Desain Web — Telkom University Surabaya', meta: '2025' },
+  { label: 'Sertifikasi Dasar Pemrograman Web & AI — Dicoding / Elevate', meta: '2024 – 2025' }
+];
 
 const About = () => {
+  const [expanded, setExpanded] = useState(false);
+  const [ref, isVisible] = useReveal();
+
   return (
-    <section id="about">
-      <div className="container">
-        <h2 className="section-title">About Me</h2>
-        <div className="about-content">
-          <div className="about-image">
-            <img 
-              src="/profile.png" 
-              alt="My Profile Picture" 
-            />
+    <section id="about" className="about-section">
+      <div className={`container reveal ${isVisible ? 'is-visible' : ''}`} ref={ref}>
+        <div className="about-split">
+          <div className="about-photo">
+            <img src="/profile.png" alt="Abdan Rasya" loading="lazy" />
           </div>
-          <div className="about-text glass" style={{ padding: '2rem', borderRadius: '20px' }}>
+
+          <div className="about-body">
+            <h2 className="about-heading">
+              Saya membantu mengubah ide menjadi website &amp; aplikasi web yang rapi, cepat, dan siap digunakan.
+            </h2>
             <p>
-              Saya adalah siswa <strong>SMK Telkom Sidoarjo</strong> jurusan <strong>Sistem Informasi Jaringan dan Aplikasi (SIJA)</strong> yang memiliki minat besar dalam pengembangan website dan desain antarmuka pengguna (UI/UX).
+              Saya Abdan Rasya, siswa SMK Telkom Sidoarjo jurusan Sistem Informasi Jaringan dan Aplikasi (SIJA). Selama beberapa tahun terakhir, saya fokus membangun aplikasi web menggunakan Laravel, React, Next.js, PHP, dan MySQL dengan struktur kode yang bersih.
             </p>
             <p>
-              Selama belajar di sekolah, saya telah mengerjakan berbagai project aplikasi dan website yang mengajarkan saya bagaimana merancang solusi digital yang tidak hanya fungsional, tapi juga memberikan pengalaman yang menyenangkan bagi pengguna.
+              Melalui pengalaman Pra Praktek Kerja Lapangan (PPKL) di CV Optik Aaliyah Indonesia dan berbagai proyek freelance, saya terbiasa menangani pengembangan frontend hingga integrasi backend dan database—dari tahap perencanaan hingga produk siap dipakai.
             </p>
-            <p>
-              Saya selalu bersemangat untuk terus mengeksplorasi teknologi baru, mulai dari mengutak-atik desain di Figma, menyusun tata letak  frontend, hingga merancang alur data di backend.
-            </p>
+
+            <button
+              type="button"
+              className="read-more-btn"
+              onClick={() => setExpanded(!expanded)}
+              aria-expanded={expanded}
+            >
+              <span>{expanded ? 'Show less' : 'Read more'}</span>
+              <ArrowRight size={15} />
+            </button>
+
+            {expanded && (
+              <div className="about-extra">
+                {credentials.map((item, idx) => (
+                  <div className="about-extra-row" key={idx}>
+                    <span>{item.label}</span>
+                    <span>{item.meta}</span>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
         </div>
       </div>

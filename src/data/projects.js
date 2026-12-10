@@ -1,50 +1,67 @@
+import img1 from '../img/1.png';
+import img2 from '../img/2.png';
+import img3 from '../img/3.png';
+import img4 from '../img/4.png';
+import img5 from '../img/5.png';
+import img6 from '../img/6.png';
+
 export const projects = [
   {
     id: 101,
     title: 'ARMotoBoost',
-    desc: 'Sistem penjualan sparepart motor',
+    category: 'Web Application',
+    year: '2025',
+    desc: 'Sistem penjualan dan inventarisasi sparepart motor berbasis web dengan laporan transaksi real-time.',
     fullDesc: 'Aplikasi berbasis web untuk memudahkan proses penjualan dan inventarisasi sparepart motor. Fitur mencakup manajemen stok barang, riwayat transaksi, dan laporan penjualan bulanan. Dibangun untuk mempercepat proses bisnis toko sparepart.',
-    image: 'src/img/1.png',
+    image: img1,
     tech: ['Laravel', 'MySQL', 'Bootstrap'],
-    demoUrl: '#',
-    githubUrl: '#'
-  },
-  {
-    id: 102,
-    title: 'Aplikasi Keuangan',
-    desc: 'Aplikasi pencatatan pemasukan dan pengeluaran keuangan pribadi',
-    fullDesc: 'Platform sederhana namun powerful untuk mencatat setiap arus kas, baik pemasukan maupun pengeluaran. Terdapat fitur visualisasi data menggunakan Chart.js yang memudahkan pengguna memantau kondisi keuangan mereka setiap bulan.',
-    image: 'src/img/3.png',
-    tech: ['Laravel', 'Chart.js', 'MySQL'],
     demoUrl: '#',
     githubUrl: '#'
   },
   {
     id: 103,
     title: 'Optik Aaliyah',
-    desc: 'Website untuk toko optik Aaliyah, menampilkan katalog produk, informasi layanan, dan formulir kontak.',
+    category: 'Company Profile & Catalog',
+    year: '2025',
+    desc: 'Website toko optik yang menampilkan katalog produk, informasi layanan, dan formulir konsultasi.',
     fullDesc: 'Website responsif untuk toko optik Aaliyah yang menampilkan katalog produk lengkap, informasi layanan, dan formulir kontak yang mudah digunakan.',
-    image: 'src/img/2.png',
-    tech: ['React','Next.js', 'OpenAI API', 'Express', 'CSS'],
+    image: img2,
+    tech: ['React', 'Next.js', 'OpenAI API', 'Express', 'CSS'],
+    demoUrl: '#',
+    githubUrl: '#'
+  },
+  {
+    id: 102,
+    title: 'Aplikasi Keuangan',
+    category: 'Personal Finance Tool',
+    year: '2024',
+    desc: 'Platform pencatatan pemasukan dan pengeluaran pribadi lengkap dengan visualisasi arus kas bulanan.',
+    fullDesc: 'Platform sederhana namun powerful untuk mencatat setiap arus kas, baik pemasukan maupun pengeluaran. Terdapat fitur visualisasi data menggunakan Chart.js yang memudahkan pengguna memantau kondisi keuangan mereka setiap bulan.',
+    image: img3,
+    tech: ['Laravel', 'Chart.js', 'MySQL'],
     demoUrl: '#',
     githubUrl: '#'
   },
   {
     id: 104,
     title: 'Sajiku Mama',
-    desc: 'Desain UI/UX untuk aplikasi UMKM makanan rumahan',
-    fullDesc: 'Proyek perancangan antarmuka (UI/UX) untuk aplikasi pemesanan makanan katering rumahan. Fokus utama adalah menciptakan alur pengguna yang ramah bagi audiens ibu-ibu dan tampilan yang menggugah selera.',
-    image: 'src/img/4.png',
-    tech: ['Figma', 'UI/UX Design'],
+    category: 'Web Interface',
+    year: '2024',
+    desc: 'Website pemesanan katering rumahan dengan tampilan yang ramah pengguna.',
+    fullDesc: 'Proyek pengembangan antarmuka web untuk aplikasi pemesanan makanan katering rumahan. Fokus utama adalah menciptakan alur pemesanan yang mudah dipahami dan tampilan yang menggugah selera.',
+    image: img4,
+    tech: ['HTML', 'CSS', 'JavaScript'],
     demoUrl: '#',
     githubUrl: '#'
   },
   {
     id: 105,
     title: 'Task Management App',
-    desc: 'Alat manajemen tugas kolaboratif dengan pembaruan waktu nyata, papan kanban seret dan lepas, serta ruang kerja tim.',
+    category: 'Productivity App',
+    year: '2024',
+    desc: 'Alat manajemen tugas kolaboratif dengan pembaruan waktu nyata, papan kanban, dan ruang kerja tim.',
     fullDesc: 'Alat manajemen tugas kolaboratif dengan pembaruan waktu nyata, papan kanban seret dan lepas, serta ruang kerja tim.',
-    image: 'src/img/5.png',
+    image: img5,
     tech: ['React', 'Firebase', 'Tailwind', 'Redux'],
     demoUrl: '#',
     githubUrl: '#'
@@ -52,9 +69,11 @@ export const projects = [
   {
     id: 106,
     title: 'AI Image Generator',
-    desc: 'Aplikasi berbasis AI yang menghasilkan visual menakjubkan dari deskripsi teks menggunakan model-model canggih.',
-    fullDesc: 'Aplikasi inovatif yang memanfaatkan API OpenAI untuk menghasilkan gambar berkualitas tinggi berdasarkan prompt teks pengguna. Platform ini menawarkan galeri gambar yang dihasilkan komunitas, kemampuan untuk mengunduh karya, dan desain responsif yang bekerja sempurna pada perangkat mobile.',
-    image: 'src/img/6.png',
+    category: 'Creative Tool',
+    year: '2024',
+    desc: 'Aplikasi berbasis AI untuk menghasilkan visual dari deskripsi teks menggunakan model generatif.',
+    fullDesc: 'Aplikasi inovatif yang memanfaatkan API OpenAI untuk menghasilkan gambar berkualitas tinggi berdasarkan prompt teks pengguna. Platform ini menawarkan galeri gambar yang dihasilkan komunitas, kemampuan untuk mengunduh karya, dan desain responsif.',
+    image: img6,
     tech: ['React', 'OpenAI API', 'Express', 'CSS'],
     demoUrl: '#',
     githubUrl: '#'

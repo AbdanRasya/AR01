@@ -1,12 +1,12 @@
 import React, { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { ArrowLeft, ExternalLink } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { FaGithub as Github } from 'react-icons/fa';
 import { projects } from '../data/projects';
 
 const ProjectDetail = () => {
   const { id } = useParams();
-  const project = projects.find(p => p.id === parseInt(id));
+  const project = projects.find((p) => p.id === parseInt(id, 10));
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -14,56 +14,87 @@ const ProjectDetail = () => {
 
   if (!project) {
     return (
-      <section className="project-detail" style={{ paddingTop: '150px', textAlign: 'center', minHeight: '60vh' }}>
-        <h2>Project not found</h2>
-        <Link to="/" className="btn btn-primary" style={{ marginTop: '2rem' }}>
-          <ArrowLeft size={20} /> Back to Home
-        </Link>
-      </section>
+      <main className="project-detail">
+        <div className="container">
+          <Link to="/" className="back-link">
+            <ArrowLeft size={16} /> Back to Home
+          </Link>
+          <h1 className="detail-title">Project not found</h1>
+        </div>
+      </main>
     );
   }
 
   return (
-    <section className="project-detail" style={{ paddingTop: '150px', minHeight: '100vh' }}>
+    <main className="project-detail">
       <div className="container">
-        <Link to="/" className="btn btn-outline" style={{ marginBottom: '2rem', display: 'inline-flex' }}>
-          <ArrowLeft size={20} /> Back to Home
+        <Link to="/" className="back-link">
+          <ArrowLeft size={16} /> Back to Selected Work
         </Link>
-        
-        <div className="project-detail-header">
-          <h1 className="hero-title">{project.title}</h1>
-          <div className="tech-stack" style={{ marginTop: '1rem', marginBottom: '2rem' }}>
-            {project.tech.map((tech, index) => (
-              <span className="tech-tag" key={index}>{tech}</span>
-            ))}
+
+        <header className="detail-header">
+          <div className="work-meta-line">
+            <span className="work-category">{project.category}</span>
+            <span>·</span>
+            <span>{project.year}</span>
           </div>
-        </div>
-
-        <div className="project-detail-image" style={{ marginBottom: '3rem' }}>
-          <img 
-            src={project.image} 
-            alt={project.title} 
-            style={{ width: '100%', borderRadius: '24px', boxShadow: '0 20px 40px rgba(0,0,0,0.4)', maxHeight: '600px', objectFit: 'cover' }} 
-          />
-        </div>
-
-        <div className="project-detail-content glass" style={{ padding: '3rem', borderRadius: '24px' }}>
-          <h2 style={{ marginBottom: '1.5rem', fontSize: '2rem' }}>About the Project</h2>
-          <p style={{ fontSize: '1.1rem', color: 'var(--text-secondary)', marginBottom: '2rem', whiteSpace: 'pre-line' }}>
-            {project.fullDesc || project.desc}
+          <h1 className="detail-title">{project.title}</h1>
+          <p className="hero-intro" style={{ marginBottom: 0 }}>
+            {project.desc}
           </p>
-          
-          <div className="project-detail-links" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-            <a href={project.demoUrl} target="_blank" rel="noreferrer" className="btn btn-primary" style={{ padding: '1rem 2rem' }}>
-              <ExternalLink size={20} /> Live Demo
-            </a>
-            <a href={project.githubUrl} target="_blank" rel="noreferrer" className="btn btn-outline" style={{ padding: '1rem 2rem' }}>
-              <Github size={20} /> Source Code
-            </a>
+        </header>
+
+        <div className="detail-image-wrap">
+          <img src={project.image} alt={project.title} />
+        </div>
+
+        <div className="detail-grid">
+          <aside>
+            <div className="detail-meta-item">
+              <div className="detail-meta-label">Category</div>
+              <div className="detail-meta-val">{project.category}</div>
+            </div>
+            <div className="detail-meta-item">
+              <div className="detail-meta-label">Year</div>
+              <div className="detail-meta-val">{project.year}</div>
+            </div>
+            <div className="detail-meta-item">
+              <div className="detail-meta-label">Tech Stack</div>
+              <div className="tech-tags-inline">
+                {project.tech.map((tech, index) => (
+                  <span className="tech-tag" key={index}>{tech}</span>
+                ))}
+              </div>
+            </div>
+          </aside>
+
+          <div>
+            <span className="section-kicker">Overview</span>
+            <p
+              style={{
+                fontSize: '1.08rem',
+                color: 'var(--text-body)',
+                lineHeight: 1.75,
+                marginTop: '1rem',
+                marginBottom: '2.25rem',
+                whiteSpace: 'pre-line'
+              }}
+            >
+              {project.fullDesc || project.desc}
+            </p>
+
+            <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+              <a href={project.demoUrl} target="_blank" rel="noreferrer" className="btn btn-primary">
+                Live Demo <ArrowUpRight size={16} />
+              </a>
+              <a href={project.githubUrl} target="_blank" rel="noreferrer" className="btn btn-outline">
+                <Github size={16} /> Source Code
+              </a>
+            </div>
           </div>
         </div>
       </div>
-    </section>
+    </main>
   );
 };
 
