@@ -17,9 +17,12 @@ import {
   SiNextdotjs,
   SiExpress,
   SiFirebase,
-  SiVite
+  SiVite,
+  SiPostgresql,
+  SiPrisma,
+  SiSqlite
 } from 'react-icons/si';
-import { Terminal } from 'lucide-react';
+import { Database, Terminal } from 'lucide-react';
 import { useReveal } from '../hooks/useReveal';
 
 const stackGroups = [
@@ -30,7 +33,7 @@ const stackGroups = [
       { name: 'HTML5', icon: <FaHtml5 size={16} /> },
       { name: 'CSS3', icon: <FaCss3Alt size={16} /> },
       { name: 'JavaScript', icon: <FaJs size={16} /> },
-      { name: 'React', icon: <FaReact size={16} /> },
+      { name: 'React.js', icon: <FaReact size={16} /> },
       { name: 'Next.js', icon: <SiNextdotjs size={15} /> },
       { name: 'Tailwind CSS', icon: <SiTailwindcss size={16} /> },
       { name: 'Bootstrap', icon: <FaBootstrap size={16} /> }
@@ -44,7 +47,11 @@ const stackGroups = [
       { name: 'Laravel', icon: <FaLaravel size={16} /> },
       { name: 'Node.js', icon: <FaNodeJs size={16} /> },
       { name: 'Express.js', icon: <SiExpress size={15} /> },
+      { name: 'Prisma ORM', icon: <SiPrisma size={15} /> },
+      { name: 'PostgreSQL', icon: <SiPostgresql size={16} /> },
+      { name: 'Neon', icon: <Database size={15} /> },
       { name: 'MySQL', icon: <SiMysql size={17} /> },
+      { name: 'SQLite', icon: <SiSqlite size={15} /> },
       { name: 'Firebase', icon: <SiFirebase size={15} /> }
     ]
   },

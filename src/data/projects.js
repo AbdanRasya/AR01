@@ -4,51 +4,172 @@ import img3 from '../img/hd-3.jpg';
 import img4 from '../img/hd-4.jpg';
 import img5 from '../img/hd-5.jpg';
 import img6 from '../img/hd-6.jpg';
+import imgPusaka from '../img/hd-pusaka.jpg';
+import imgAssignment from '../img/hd-assignment.jpg';
+import imgSipmbg from '../img/hd-sipmbg.jpg';
+import imgNeokriya from '../img/hd-neokriya.jpg';
 
 export const projects = [
   {
+    id: 201,
+    title: 'PUSAKA',
+    subtitle: 'Pusat Pengadaan & Akreditasi Supplier Nusantara',
+    category: 'Full-Stack Development · B2B Platform',
+    year: '2025',
+    role: 'Full-Stack Web Developer',
+    desc: 'Platform B2B yang menghubungkan perusahaan besar dengan supplier UMKM terpercaya berdasarkan lokasi, kapasitas produksi, sertifikasi, dan MOQ.',
+    fullDesc:
+      'PUSAKA (Pusat Pengadaan & Akreditasi Supplier Nusantara) adalah platform B2B yang dirancang untuk menjembatani perusahaan besar dengan supplier UMKM terverifikasi di Indonesia.\n\nMelalui sistem pencarian dan penyaringan terstruktur, tim pengadaan dapat menemukan mitra supplier yang tepat secara cepat berdasarkan lokasi geografis, kapasitas produksi, kelengkapan sertifikasi, Minimum Order Quantity (MOQ), serta spesifikasi kebutuhan pengadaan.',
+    features: [
+      'Pencarian & filter supplier multi-parameter (lokasi, kapasitas produksi, sertifikasi, dan MOQ).',
+      'Profil akreditasi UMKM terstruktur untuk mempermudah proses kurasi vendor B2B.',
+      'Integrasi database cloud serverless menggunakan Neon PostgreSQL dengan performa query cepat.',
+      'Antarmuka web responsif berbasis Next.js dan React.js untuk pengalaman pengadaan yang efisien.'
+    ],
+    image: imgPusaka,
+    tech: ['Next.js', 'React.js', 'Neon PostgreSQL'],
+    demoUrl: '#',
+    githubUrl: '#'
+  },
+  {
+    id: 202,
+    title: 'Student Assignment Manager',
+    subtitle: 'Web & REST API Assignment System',
+    category: 'Full-Stack Development · REST API',
+    year: '2025',
+    role: 'Full-Stack Web Developer',
+    desc: 'Aplikasi pengelolaan tugas siswa yang menyediakan sistem manajemen assignment melalui aplikasi web dan REST API terintegrasi database.',
+    fullDesc:
+      'Student Assignment Manager adalah aplikasi manajemen tugas akademik yang menggabungkan antarmuka web modern dengan layanan REST API yang terstruktur.\n\nDibangun di atas Next.js 16 dan React 19 serta Prisma ORM yang terhubung ke Neon PostgreSQL, aplikasi ini mendukung operasi CRUD penuh untuk data tugas siswa dengan validasi dan persistensi data yang andal.',
+    features: [
+      'Arsitektur Full-Stack modern menggunakan Next.js 16 dan React 19.',
+      'Integrasi REST API terstruktur untuk manajemen data assignment secara real-time.',
+      'Skema database relasional dan query type-safe menggunakan Prisma ORM.',
+      'Penyimpanan data terpusat pada PostgreSQL berbasis cloud di Neon.'
+    ],
+    image: imgAssignment,
+    tech: ['Next.js 16', 'React 19', 'Prisma ORM', 'PostgreSQL', 'Neon'],
+    demoUrl: '#',
+    githubUrl: '#'
+  },
+  {
+    id: 203,
+    title: 'SIPMBG',
+    subtitle: 'Sistem Informasi Program Makan Bergizi Gratis',
+    category: 'Frontend Development · Information System',
+    year: '2025',
+    role: 'Frontend Web Developer',
+    desc: 'Aplikasi informasi program MBG yang menyajikan menu makanan, informasi nutrisi, dan jadwal program makan bergizi untuk siswa dan masyarakat.',
+    fullDesc:
+      'SIPMBG (Sistem Informasi Program Makan Bergizi Gratis) merupakan portal informasi publik yang dirancang untuk menghadirkan transparansi dan kemudahan akses data program makan bergizi.\n\nSiswa, orang tua, maupun masyarakat dapat memantau daftar menu harian, kandungan gizi dan nutrisi, serta jadwal pelaksanaan program secara jelas melalui antarmuka React.js yang ringan.',
+    features: [
+      'Katalog menu harian lengkap dengan rincian informasi nutrisi dan porsi.',
+      'Tampilan jadwal program makan bergizi yang mudah dibaca oleh siswa dan orang tua.',
+      'Antarmuka interaktif berbasis React.js yang cepat dan responsif di berbagai perangkat.',
+      'Pengelolaan data lokal yang efisien menggunakan SQLite.'
+    ],
+    image: imgSipmbg,
+    tech: ['React.js', 'SQLite'],
+    demoUrl: '#',
+    githubUrl: '#'
+  },
+  {
+    id: 102,
+    title: 'Money Tracker',
+    subtitle: 'Personal Finance & Cashflow Management',
+    category: 'Full-Stack Development · Financial Application',
+    year: '2024',
+    role: 'Full-Stack Web Developer',
+    desc: 'Aplikasi pencatatan keuangan pribadi untuk mengelola pemasukan dan pengeluaran serta memantau aktivitas keuangan secara terstruktur.',
+    fullDesc:
+      'Money Tracker adalah aplikasi web pencatatan keuangan pribadi yang membantu pengguna mengontrol arus kas harian maupun bulanan.\n\nDibangun menggunakan PHP dan framework Laravel dengan database MySQL pada lingkungan XAMPP, aplikasi ini mencatat setiap transaksi pemasukan dan pengeluaran serta menyajikan ringkasan aktivitas keuangan secara rapi.',
+    features: [
+      'Pencatatan transaksi pemasukan dan pengeluaran dengan kategori yang jelas.',
+      'Ringkasan saldo dan rekapitulasi aktivitas keuangan berkala.',
+      'Arsitektur MVC yang rapi menggunakan PHP & Laravel.',
+      'Penyimpanan data transaksional yang terstruktur dengan MySQL.'
+    ],
+    image: img3,
+    tech: ['PHP', 'Laravel', 'MySQL', 'XAMPP'],
+    demoUrl: '#',
+    githubUrl: '#'
+  },
+  {
     id: 101,
     title: 'ARMotoBoost',
-    category: 'Web Application',
+    subtitle: 'Automotive Parts & Modification Marketplace',
+    category: 'Web Development · Marketplace',
     year: '2025',
-    desc: 'Sistem penjualan dan inventarisasi sparepart motor berbasis web dengan laporan transaksi real-time.',
-    fullDesc: 'Aplikasi berbasis web untuk memudahkan proses penjualan dan inventarisasi sparepart motor. Fitur mencakup manajemen stok barang, riwayat transaksi, dan laporan penjualan bulanan. Dibangun untuk mempercepat proses bisnis toko sparepart.',
+    role: 'Web Developer',
+    desc: 'Eksplorasi platform marketplace otomotif yang berfokus pada produk, aksesori, dan kebutuhan modifikasi kendaraan bermotor.',
+    fullDesc:
+      'ARMotoBoost adalah eksplorasi platform marketplace otomotif berbasis web yang berfokus pada penjualan sparepart, aksesori, dan kebutuhan modifikasi kendaraan bermotor.\n\nDibangun dengan PHP dan MySQL, platform ini dirancang untuk mengelola katalog produk otomotif, stok barang, serta alur transaksi dengan cepat dan terorganisir.',
+    features: [
+      'Katalog produk sparepart dan aksesori modifikasi kendaraan bermotor.',
+      'Manajemen inventaris dan ketersediaan stok barang berbasis MySQL.',
+      'Alur pencatatan transaksi dan riwayat pesanan yang terstruktur.',
+      'Dibangun menggunakan PHP native/backend yang ringan dan mudah dikembangkan.'
+    ],
     image: img1,
-    tech: ['Laravel', 'MySQL', 'Bootstrap'],
+    tech: ['PHP', 'MySQL'],
+    demoUrl: '#',
+    githubUrl: '#'
+  },
+  {
+    id: 204,
+    title: 'Neo-Kriya',
+    subtitle: 'Next.js Digital Platform',
+    category: 'Web Development',
+    year: '2025',
+    role: 'Web Developer',
+    desc: 'Proyek pengembangan platform digital Neo-Kriya yang dibangun menggunakan Next.js sebagai fondasi utama aplikasi web.',
+    fullDesc:
+      'Neo-Kriya adalah proyek pengembangan platform digital modern yang memanfaatkan Next.js sebagai fondasi utama arsitektur aplikasinya.\n\nFokus pengembangan diarahkan pada performa rendering yang cepat, struktur routing yang rapi, serta fondasi kode yang siap dikembangkan menjadi platform digital berskala luas.',
+    features: [
+      'Fondasi aplikasi web modern berbasis Next.js dengan struktur halaman terorganisir.',
+      'Optimasi performa loading dan navigasi antar halaman yang mulus.',
+      'Komponen modular yang mudah diperluas untuk kebutuhan fitur lanjutan.'
+    ],
+    image: imgNeokriya,
+    tech: ['Next.js'],
     demoUrl: '#',
     githubUrl: '#'
   },
   {
     id: 103,
     title: 'Optik Aaliyah',
+    subtitle: 'Optical Store Catalog & Service Portal',
     category: 'Company Profile & Catalog',
     year: '2025',
+    role: 'Web Developer',
     desc: 'Website toko optik yang menampilkan katalog produk, informasi layanan, dan formulir konsultasi.',
-    fullDesc: 'Website responsif untuk toko optik Aaliyah yang menampilkan katalog produk lengkap, informasi layanan, dan formulir kontak yang mudah digunakan.',
+    fullDesc:
+      'Website responsif untuk toko optik Aaliyah yang menampilkan katalog produk lengkap, informasi layanan pemeriksaan mata, serta formulir konsultasi pelanggan yang mudah digunakan.',
+    features: [
+      'Katalog koleksi kacamata dan lensa dengan tampilan editorial yang bersih.',
+      'Informasi layanan optik dan formulir konsultasi pelanggan.',
+      'Desain responsif yang nyaman diakses melalui desktop maupun ponsel.'
+    ],
     image: img2,
     tech: ['React', 'Next.js', 'OpenAI API', 'Express', 'CSS'],
     demoUrl: '#',
     githubUrl: '#'
   },
   {
-    id: 102,
-    title: 'Aplikasi Keuangan',
-    category: 'Personal Finance Tool',
-    year: '2024',
-    desc: 'Platform pencatatan pemasukan dan pengeluaran pribadi lengkap dengan visualisasi arus kas bulanan.',
-    fullDesc: 'Platform sederhana namun powerful untuk mencatat setiap arus kas, baik pemasukan maupun pengeluaran. Terdapat fitur visualisasi data menggunakan Chart.js yang memudahkan pengguna memantau kondisi keuangan mereka setiap bulan.',
-    image: img3,
-    tech: ['Laravel', 'Chart.js', 'MySQL'],
-    demoUrl: '#',
-    githubUrl: '#'
-  },
-  {
     id: 104,
     title: 'Sajiku Mama',
+    subtitle: 'Home Catering Web Ordering Interface',
     category: 'Web Interface',
     year: '2024',
+    role: 'Frontend Web Developer',
     desc: 'Website pemesanan katering rumahan dengan tampilan yang ramah pengguna.',
-    fullDesc: 'Proyek pengembangan antarmuka web untuk aplikasi pemesanan makanan katering rumahan. Fokus utama adalah menciptakan alur pemesanan yang mudah dipahami dan tampilan yang menggugah selera.',
+    fullDesc:
+      'Proyek pengembangan antarmuka web untuk aplikasi pemesanan makanan katering rumahan. Fokus utama adalah menciptakan alur pemesanan yang mudah dipahami dan tampilan menu yang menggugah selera.',
+    features: [
+      'Etalase menu katering harian yang mudah dijelajahi.',
+      'Alur pemesanan sederhana yang ramah bagi pengguna non-teknis.',
+      'Tata letak responsif dengan HTML, CSS, dan JavaScript.'
+    ],
     image: img4,
     tech: ['HTML', 'CSS', 'JavaScript'],
     demoUrl: '#',
@@ -57,10 +178,18 @@ export const projects = [
   {
     id: 105,
     title: 'Task Management App',
+    subtitle: 'Collaborative Kanban Workspace',
     category: 'Productivity App',
     year: '2024',
+    role: 'Frontend Web Developer',
     desc: 'Alat manajemen tugas kolaboratif dengan pembaruan waktu nyata, papan kanban, dan ruang kerja tim.',
-    fullDesc: 'Alat manajemen tugas kolaboratif dengan pembaruan waktu nyata, papan kanban seret dan lepas, serta ruang kerja tim.',
+    fullDesc:
+      'Alat manajemen tugas kolaboratif dengan pembaruan waktu nyata, papan kanban seret dan lepas, serta ruang kerja tim untuk memantau progres pekerjaan secara visual.',
+    features: [
+      'Papan Kanban interaktif dengan status tugas yang jelas.',
+      'Sinkronisasi pembaruan data secara real-time menggunakan Firebase.',
+      'Manajemen state aplikasi yang terstruktur dengan Redux.'
+    ],
     image: img5,
     tech: ['React', 'Firebase', 'Tailwind', 'Redux'],
     demoUrl: '#',
@@ -69,10 +198,18 @@ export const projects = [
   {
     id: 106,
     title: 'AI Image Generator',
+    subtitle: 'Generative Visual Web Tool',
     category: 'Creative Tool',
     year: '2024',
+    role: 'Full-Stack Web Developer',
     desc: 'Aplikasi berbasis AI untuk menghasilkan visual dari deskripsi teks menggunakan model generatif.',
-    fullDesc: 'Aplikasi inovatif yang memanfaatkan API OpenAI untuk menghasilkan gambar berkualitas tinggi berdasarkan prompt teks pengguna. Platform ini menawarkan galeri gambar yang dihasilkan komunitas, kemampuan untuk mengunduh karya, dan desain responsif.',
+    fullDesc:
+      'Aplikasi web yang memanfaatkan API OpenAI untuk menghasilkan gambar berkualitas tinggi berdasarkan prompt teks pengguna, lengkap dengan galeri hasil dan fitur unduh.',
+    features: [
+      'Input prompt teks untuk menghasilkan visual secara otomatis via OpenAI API.',
+      'Galeri hasil visual dengan opsi pratinjau dan unduhan.',
+      'Backend Express.js yang menghubungkan frontend React dengan layanan AI.'
+    ],
     image: img6,
     tech: ['React', 'OpenAI API', 'Express', 'CSS'],
     demoUrl: '#',
