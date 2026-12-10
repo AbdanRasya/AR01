@@ -100,19 +100,19 @@ export const projects = [
   },
   {
     id: 102,
-    title: 'Money Tracker',
-    subtitle: 'Personal Finance & Cashflow Management',
+    title: 'Rupia',
+    subtitle: 'Personal Finance App · Project UKL (Ujian Kenaikan Level)',
     category: 'Full-Stack Development · Financial Application',
     year: '2024',
-    role: 'Full-Stack Web Developer',
-    desc: 'Aplikasi pencatatan keuangan pribadi untuk mengelola pemasukan dan pengeluaran serta memantau aktivitas keuangan secara terstruktur.',
+    role: 'Full-Stack Web Developer (UKL)',
+    desc: 'Aplikasi pencatatan keuangan pribadi untuk project UKL (Ujian Kenaikan Level) di sekolah, mengelola pemasukan dan pengeluaran secara terstruktur.',
     fullDesc:
-      'Money Tracker adalah aplikasi web pencatatan keuangan pribadi yang membantu pengguna mengontrol arus kas harian maupun bulanan.\n\nDibangun menggunakan PHP dan framework Laravel dengan database MySQL pada lingkungan XAMPP, aplikasi ini mencatat setiap transaksi pemasukan dan pengeluaran serta menyajikan ringkasan aktivitas keuangan secara rapi.',
+      'Rupia adalah aplikasi web pencatatan keuangan pribadi yang dibangun sebagai proyek UKL (Ujian Kenaikan Level) di SMK Telkom Sidoarjo untuk membantu pengguna mengontrol arus kas harian maupun bulanan.\n\nDibangun menggunakan PHP dan framework Laravel dengan database MySQL pada lingkungan XAMPP, aplikasi ini mencatat setiap transaksi pemasukan dan pengeluaran serta menyajikan ringkasan aktivitas keuangan secara rapi.',
     features: [
+      'Dikembangkan sebagai proyek resmi UKL (Ujian Kenaikan Level) di SMK Telkom Sidoarjo.',
       'Pencatatan transaksi pemasukan dan pengeluaran dengan kategori yang jelas.',
       'Ringkasan saldo dan rekapitulasi aktivitas keuangan berkala.',
-      'Arsitektur MVC yang rapi menggunakan PHP & Laravel.',
-      'Penyimpanan data transaksional yang terstruktur dengan MySQL.'
+      'Arsitektur MVC menggunakan PHP & Laravel dengan penyimpanan data terstruktur di MySQL.'
     ],
     image: img3,
     tech: ['PHP', 'Laravel', 'MySQL', 'XAMPP'],
