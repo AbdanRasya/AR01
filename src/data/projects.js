@@ -1,14 +1,14 @@
-import img1 from '../img/hd-1.jpg';
-import img2 from '../img/hd-2.jpg';
-import img3 from '../img/hd-3.jpg';
-import img4 from '../img/hd-4.jpg';
-import img5 from '../img/hd-5.jpg';
-import img6 from '../img/hd-6.jpg';
+import img1 from '../img/1.png';
+import img2 from '../img/2.png';
+import img3 from '../img/3.png';
+import img4 from '../img/4.png';
+import img5 from '../img/5.png';
+import img6 from '../img/6.png';
 import imgPusaka from '../img/hd-pusaka.jpg';
 import imgAssignment from '../img/hd-assignment.jpg';
 import imgSipmbg from '../img/hd-sipmbg.jpg';
 import imgNeokriya from '../img/hd-neokriya.jpg';
-import imgSmartToilet from '../img/hd-smart-toilet.jpg';
+import imgSmartToilet from '../img/smart-toilet.jpg';
 
 export const projects = [
   {
