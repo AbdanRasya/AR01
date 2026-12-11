@@ -17,7 +17,7 @@ const certificates = [
     title: 'Sefest — Lomba Desain Web',
     issuer: 'Telkom University Surabaya',
     year: '2025',
-    description: 'Masuk dalam jajaran 10 besar finalis lomba desain web se-Indonesia.',
+    description: 'Masuk dalam jajaran 5 besar finalis lomba desain web se-Indonesia.',
   },
   {
     title: 'UI/UX Design Competition',

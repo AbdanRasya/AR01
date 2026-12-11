@@ -5,7 +5,7 @@ import { useReveal } from '../hooks/useReveal';
 const credentials = [
   { label: 'Pra Praktek Kerja Lapangan — CV Optik Aaliyah Indonesia', meta: 'Jul – Des 2025' },
   { label: 'Programmer & Web Developer (DTP) — SMK Telkom Sidoarjo', meta: '2024 – 2025' },
-  { label: 'Top 10 Finalis Sefest Desain Web — Telkom University Surabaya', meta: '2025' },
+  { label: 'Top 5 Finalis Sefest Desain Web — Telkom University Surabaya', meta: '2025' },
   { label: 'Sertifikasi Dasar Pemrograman Web & AI — Dicoding / Elevate', meta: '2024 – 2025' }
 ];
 
