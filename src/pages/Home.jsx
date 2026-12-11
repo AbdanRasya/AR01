@@ -5,6 +5,7 @@ import About from '../components/About';
 import Approach from '../components/Approach';
 import Skills from '../components/Skills';
 import Projects from '../components/Projects';
+import Certificates from '../components/Certificates';
 import Notes from '../components/Notes';
 import Contact from '../components/Contact';
 
@@ -17,6 +18,7 @@ const Home = () => {
       <Approach />
       <Skills />
       <Projects />
+      <Certificates />
       <Notes />
       <Contact />
     </main>

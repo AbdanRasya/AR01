@@ -759,6 +759,55 @@ img {
   color: rgba(255, 255, 255, 0.75);
 }
 
+/* Certificates Section */
+.cert-section {
+  padding: 4.5rem 0 5.5rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.cert-card {
+  padding: 1.85rem;
+  border-radius: 14px;
+  border: 1px solid var(--border-color);
+  background: var(--surface-color);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.cert-card:hover {
+  border-color: var(--border-strong);
+  background: var(--surface-hover);
+}
+
+.cert-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.cert-title {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.015em;
+}
+
+.cert-desc {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
 /* Notes Section (Clean Minimalist List) */
 .notes-section {
   padding: 4.5rem 0 5.5rem;
@@ -1448,6 +1497,10 @@ img {
 
   .mosaic-item {
     flex: 0 0 260px;
+  }
+
+  .cert-grid {
+    grid-template-columns: 1fr;
   }
 
   .work-list-row {
